@@ -89,9 +89,26 @@
       "id": "paths",
       "name": "Learning Paths",
       "icon": "🧭"
+    },
+    {
+      "id": "academy",
+      "name": "Code Academy",
+      "icon": "📘"
     }
   ],
   "resources": [
+    {
+      "id": "ashworth-code-academy",
+      "title": "Ashworth's Code Academy",
+      "description": "One book of the code from Full Sail. Open the contents, pick a language, and read the program. PowerShell, Docker, and Samba include the lab screenshots.",
+      "category": "academy",
+      "tags": ["code", "python", "full sail", "book"],
+      "level": "Beginner",
+      "type": "Book",
+      "tier": "free",
+      "url": "./academy/code-academy.pdf",
+      "featured": true
+    },
     {
       "id": "path-cert-math-course",
       "title": "GetNow Course — College Math + Network+ / Security+ / CISSP",
